@@ -1,0 +1,55 @@
+{
+  "max_seq_length_95th": 57,
+  "binary_class_weights": [
+    0.6665064872657376,
+    2.0014430014430014
+  ],
+  "binary_imbalance_ratio": 3.0028860028860027,
+  "type_class_weights": {
+    "sarcasm": {
+      "pos_count": 573,
+      "neg_count": 120,
+      "imbalance_ratio": 0.21,
+      "bce_pos_weight": 0.2094,
+      "inv_freq_weight": 0.6047
+    },
+    "irony": {
+      "pos_count": 121,
+      "neg_count": 572,
+      "imbalance_ratio": 4.73,
+      "bce_pos_weight": 4.7273,
+      "inv_freq_weight": 2.8636
+    },
+    "satire": {
+      "pos_count": 18,
+      "neg_count": 675,
+      "imbalance_ratio": 37.5,
+      "bce_pos_weight": 37.5,
+      "inv_freq_weight": 19.25
+    },
+    "understatement": {
+      "pos_count": 7,
+      "neg_count": 686,
+      "imbalance_ratio": 98.0,
+      "bce_pos_weight": 98.0,
+      "inv_freq_weight": 49.5
+    },
+    "overstatement": {
+      "pos_count": 36,
+      "neg_count": 657,
+      "imbalance_ratio": 18.25,
+      "bce_pos_weight": 18.25,
+      "inv_freq_weight": 9.625
+    },
+    "rhetorical_question": {
+      "pos_count": 83,
+      "neg_count": 610,
+      "imbalance_ratio": 7.35,
+      "bce_pos_weight": 7.3494,
+      "inv_freq_weight": 4.1747
+    }
+  },
+  "overlap_count": 175,
+  "total_sarcastic": 867,
+  "total_rows": 3468
+}

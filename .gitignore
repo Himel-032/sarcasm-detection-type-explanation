@@ -1,0 +1,11 @@
+data/cache
+.venv
+__pycache__
+*.pyc
+
+models
+~$plainable_Sarcasm_Detection_Full_Project_Report.docx
+
+Complete_Line_By_Line_Code_Explanation_Report.docx
+
+PROJECT_REPORT_WRITEUP.md

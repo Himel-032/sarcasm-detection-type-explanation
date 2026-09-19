@@ -1,0 +1,54 @@
+{
+  "stage1": {
+    "accuracy": 0.6109510086455331,
+    "macro_precision": 0.5679319821367228,
+    "macro_recall": 0.587422634836428,
+    "macro_f1": 0.5600788843499085
+  },
+  "stage2": {
+    "micro_f1": 0.5373961218836565,
+    "macro_f1": 0.3570435082877479,
+    "per_class": {
+      "sarcasm": {
+        "precision": 0.8117647058823529,
+        "recall": 0.9857142857142858,
+        "f1": 0.8903225806451613,
+        "support": 70
+      },
+      "irony": {
+        "precision": 0.24561403508771928,
+        "recall": 0.8235294117647058,
+        "f1": 0.3783783783783784,
+        "support": 17
+      },
+      "satire": {
+        "precision": 0.06666666666666667,
+        "recall": 0.75,
+        "f1": 0.12244897959183673,
+        "support": 4
+      },
+      "understatement": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "overstatement": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1": 0.1111111111111111,
+        "support": 3
+      },
+      "rhetorical_question": {
+        "precision": 0.47058823529411764,
+        "recall": 1.0,
+        "f1": 0.64,
+        "support": 8
+      }
+    }
+  },
+  "stage3": {
+    "rougeL": 0.5353771601404083,
+    "bleu": 0.2809491308398381
+  }
+}
